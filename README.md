@@ -4,23 +4,14 @@
 
 Windows için hızlı açılan, az kaynak kullanan bir PDF okuyucu ve düzenleyici.
 
-## İndirme
+## İndirme ve kurulum
 
-En son sürümü [Releases](https://github.com/MustafaGuldiken/CatPDF-releases/releases/latest) sayfasından indirin: `CatPDF-Setup-<sürüm>.exe`.
+1. En son sürümü [Releases](https://github.com/MustafaGuldiken/CatPDF-releases/releases/latest) sayfasından indirin: `CatPDF-Setup-<sürüm>.exe`.
+2. İndirdiğiniz dosyayı çalıştırıp kurulum sihirbazını izleyin.
 
 - **Sistem gereksinimi:** Windows 10 sürüm 2004 (derleme 19041) veya üstü, 64 bit (x64). Başka bir şey kurmanız gerekmez.
 - **Arayüz dilleri:** Türkçe, English, Español, Deutsch, Français, Svenska.
-- **Güncellemeler:** Kurulan program yeni sürümleri bu sayfadan kendisi denetler ve kurar. Bu özellik *Dosya ▸ Ayarlar*'dan kapatılabilir.
-
-### İndirilen dosyayı doğrulama
-
-Her kurulum dosyasının yanında bir `.sha256` dosyası bulunur. PowerShell'de:
-
-```powershell
-Get-FileHash .\CatPDF-Setup-1.0.0.exe -Algorithm SHA256
-```
-
-Çıkan değer `.sha256` dosyasındaki değerle aynı olmalıdır.
+- **Güncellemeler:** Program internete bağlıyken yeni sürümleri kendisi indirir ve kurar; sizin bir şey yapmanız gerekmez. Her güncelleme kurulmadan önce bozulmamış ve değiştirilmemiş olduğu otomatik olarak denetlenir.
 
 ## Lisans
 
@@ -35,23 +26,14 @@ Bu depo yalnızca kurulum dosyalarını içerir.
 
 A fast-starting, lightweight PDF reader and editor for Windows.
 
-### Download
+### Download and installation
 
-Download the latest version from the [Releases](https://github.com/MustafaGuldiken/CatPDF-releases/releases/latest) page: `CatPDF-Setup-<version>.exe`.
+1. Download the latest version from the [Releases](https://github.com/MustafaGuldiken/CatPDF-releases/releases/latest) page: `CatPDF-Setup-<version>.exe`.
+2. Run the downloaded file and follow the setup wizard.
 
 - **Requirements:** Windows 10 version 2004 (build 19041) or later, 64-bit (x64). Nothing else needs to be installed.
 - **Languages:** Türkçe, English, Español, Deutsch, Français, Svenska.
-- **Updates:** the installed program checks this page for new versions and installs them itself. This can be turned off in *File ▸ Settings*.
-
-### Verifying the download
-
-Every installer comes with a `.sha256` file. In PowerShell:
-
-```powershell
-Get-FileHash .\CatPDF-Setup-1.0.0.exe -Algorithm SHA256
-```
-
-The value must match the one in the `.sha256` file.
+- **Updates:** while connected to the internet, the program downloads and installs new versions by itself; you do not need to do anything. Every update is checked automatically for damage and tampering before it is installed.
 
 ### License
 
