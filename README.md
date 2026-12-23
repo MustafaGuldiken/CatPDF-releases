@@ -11,7 +11,6 @@ Windows için hızlı açılan, az kaynak kullanan bir PDF okuyucu ve düzenleyi
 
 - **Sistem gereksinimi:** Windows 10 sürüm 2004 (derleme 19041) veya üstü, 64 bit (x64). Başka bir şey kurmanız gerekmez.
 - **Arayüz dilleri:** Türkçe, English, Español, Deutsch, Français, Svenska.
-- **Güncellemeler:** Program internete bağlıyken yeni sürümleri kendisi indirir ve kurar; sizin bir şey yapmanız gerekmez. Her güncelleme kurulmadan önce bozulmamış ve değiştirilmemiş olduğu otomatik olarak denetlenir.
 
 ## Lisans
 
@@ -33,7 +32,6 @@ A fast-starting, lightweight PDF reader and editor for Windows.
 
 - **Requirements:** Windows 10 version 2004 (build 19041) or later, 64-bit (x64). Nothing else needs to be installed.
 - **Languages:** Türkçe, English, Español, Deutsch, Français, Svenska.
-- **Updates:** while connected to the internet, the program downloads and installs new versions by itself; you do not need to do anything. Every update is checked automatically for damage and tampering before it is installed.
 
 ### License
 
